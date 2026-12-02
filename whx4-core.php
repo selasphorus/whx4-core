@@ -34,7 +34,7 @@ define( 'WXC_PLUGIN_BLOCKS', WXC_PLUGIN_DIR . '/blocks/' );
 // Some constants were previously defined via Plugin.php protected function defineConstants(): void {} and called via boot
 // -- perhaps revisit this alternate approach to constants if things get too messy here.
 define( 'WXC_TEXTDOMAIN', 'wxc' );
-define( 'WXC_VERSION', '2.0.0' );
+define( 'WXC_VERSION', get_file_data( __FILE__, [ 'Version' => 'Version' ] )['Version'] );
 define( 'WXC_DEBUG', true ); // tft!
 
 // Via Composer
